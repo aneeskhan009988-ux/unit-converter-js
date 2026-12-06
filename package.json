@@ -1,0 +1,11 @@
+{
+  "name": "unit-converter-js",
+  "version": "1.0.0",
+  "description": "Small unit conversion library for JavaScript: length, weight, temperature, volume, speed, area, time, storage, pressure, energy, power and fuel economy.",
+  "main": "index.js",
+  "files": ["index.js", "factors.json"],
+  "scripts": { "test": "node test.js" },
+  "keywords": ["unit-converter", "converter", "units", "conversion", "metric", "imperial", "javascript"],
+  "license": "MIT",
+  "homepage": "https://thekingconverter.com"
+}
